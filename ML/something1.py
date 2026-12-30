@@ -1,0 +1,13 @@
+import pandas as pd
+df=pd.read_csv(r"E:\practicals\ML\sdata.csv")
+print(df)
+print("head data")
+print(df.head(2))
+print("tail")
+print(df.tail(2))
+print("sample 2")
+print(df.sample(2))
+print("sample 5")
+print(df.sample(5))
+print("nlargest")
+print(df.nlargest(3, 'price'))
